@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>blog/index.html</loc></url>
+  <url><loc>blog/5-metrics/index.html</loc></url>
+  <url><loc>blog/importing-content/index.html</loc></url>
+  <url><loc>blog/simpler-dashboard-experience/index.html</loc></url>
+  <url><loc>blog/styling-elements/index.html</loc></url>
+  <url><loc>blog/what-we-learned-from-10k-users/index.html</loc></url>
+</urlset>
